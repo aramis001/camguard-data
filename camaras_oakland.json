@@ -1,0 +1,182 @@
+[
+ {
+  "id": "oak-01",
+  "nombre": "Martin Luther King Junior Way (42nd St - 43rd St)",
+  "lat": 37.83183,
+  "lon": -122.26791,
+  "estado": "multas",
+  "limite_mph": 30,
+  "precision": "tramo",
+  "fuente": "City of Oakland / OakDOT — Speed Safety Cameras Background & FAQ - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "oak-02",
+  "nombre": "Claremont Avenue (Hillegass Ave - College Ave)",
+  "lat": 37.84804,
+  "lon": -122.25328,
+  "estado": "multas",
+  "limite_mph": 30,
+  "precision": "tramo",
+  "fuente": "City of Oakland / OakDOT — Speed Safety Cameras Background & FAQ - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "oak-03",
+  "nombre": "Foothill Boulevard (Irving St - 24th Ave)",
+  "lat": 37.78474,
+  "lon": -122.23152,
+  "estado": "multas",
+  "limite_mph": 25,
+  "precision": "tramo",
+  "fuente": "City of Oakland / OakDOT — Speed Safety Cameras Background & FAQ - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "oak-04",
+  "nombre": "Foothill Boulevard (19th Ave - 20th Ave)",
+  "lat": 37.78783,
+  "lon": -122.23893,
+  "estado": "multas",
+  "limite_mph": 30,
+  "precision": "tramo",
+  "fuente": "City of Oakland / OakDOT — Speed Safety Cameras Background & FAQ - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "oak-05",
+  "nombre": "7th Street (Adeline St - Linden St)",
+  "lat": 37.80335,
+  "lon": -122.28778,
+  "estado": "multas",
+  "limite_mph": 30,
+  "precision": "tramo",
+  "fuente": "City of Oakland / OakDOT — Speed Safety Cameras Background & FAQ - lista oficial; geocodificado con US Census Geocoder y Photon/OpenStreetMap 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "oak-06",
+  "nombre": "West Grand Avenue (Chestnut St - Linden St)",
+  "lat": 37.81525,
+  "lon": -122.28237,
+  "estado": "multas",
+  "limite_mph": 30,
+  "precision": "tramo",
+  "fuente": "City of Oakland / OakDOT — Speed Safety Cameras Background & FAQ - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "oak-07",
+  "nombre": "Broadway (26th St - 27th St)",
+  "lat": 37.8152,
+  "lon": -122.26435,
+  "estado": "multas",
+  "limite_mph": 20,
+  "precision": "tramo",
+  "fuente": "City of Oakland / OakDOT — Speed Safety Cameras Background & FAQ - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "oak-08",
+  "nombre": "San Pablo Avenue (Athens Ave - Sycamore St)",
+  "lat": 37.81586,
+  "lon": -122.27493,
+  "estado": "multas",
+  "limite_mph": 25,
+  "precision": "tramo",
+  "fuente": "City of Oakland / OakDOT — Speed Safety Cameras Background & FAQ - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "oak-09",
+  "nombre": "7th Street (Broadway - Franklin St)",
+  "lat": 37.79927,
+  "lon": -122.2736,
+  "estado": "multas",
+  "limite_mph": 20,
+  "precision": "tramo",
+  "fuente": "City of Oakland / OakDOT — Speed Safety Cameras Background & FAQ - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "oak-10",
+  "nombre": "MacArthur Boulevard (Green Acre Rd - Enos Ave)",
+  "lat": 37.78534,
+  "lon": -122.19095,
+  "estado": "multas",
+  "limite_mph": 30,
+  "precision": "tramo",
+  "fuente": "City of Oakland / OakDOT — Speed Safety Cameras Background & FAQ - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "oak-11",
+  "nombre": "Fruitvale Avenue (Galindo St - Logan St)",
+  "lat": 37.78722,
+  "lon": -122.22134,
+  "estado": "multas",
+  "limite_mph": 25,
+  "precision": "tramo",
+  "fuente": "City of Oakland / OakDOT — Speed Safety Cameras Background & FAQ - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "oak-12",
+  "nombre": "International Boulevard (40th Ave - 41st Ave)",
+  "lat": 37.77364,
+  "lon": -122.21769,
+  "estado": "multas",
+  "limite_mph": 25,
+  "precision": "tramo",
+  "fuente": "City of Oakland / OakDOT — Speed Safety Cameras Background & FAQ - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "oak-13",
+  "nombre": "Hegenberger Road (Spencer St - Hawley St)",
+  "lat": 37.75616,
+  "lon": -122.19445,
+  "estado": "multas",
+  "limite_mph": 40,
+  "precision": "tramo",
+  "fuente": "City of Oakland / OakDOT — Speed Safety Cameras Background & FAQ - lista oficial; punto medio aproximado del tramo, geocodificado 2026-12-08"
+ },
+ {
+  "id": "oak-14",
+  "nombre": "73rd Avenue (Fresno St - Krause Ave)",
+  "lat": 37.7646,
+  "lon": -122.17894,
+  "estado": "multas",
+  "limite_mph": 30,
+  "precision": "tramo",
+  "fuente": "City of Oakland / OakDOT — Speed Safety Cameras Background & FAQ - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "oak-15",
+  "nombre": "Bancroft Avenue (86th Ave - Auseon Ave)",
+  "lat": 37.75655,
+  "lon": -122.16801,
+  "estado": "multas",
+  "limite_mph": 35,
+  "precision": "tramo",
+  "fuente": "City of Oakland / OakDOT — Speed Safety Cameras Background & FAQ - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "oak-16",
+  "nombre": "98th Avenue (Blake Dr - Gould St)",
+  "lat": 37.73767,
+  "lon": -122.18093,
+  "estado": "multas",
+  "limite_mph": 30,
+  "precision": "tramo",
+  "fuente": "City of Oakland / OakDOT — Speed Safety Cameras Background & FAQ - lista oficial; geocodificado con US Census Geocoder y Photon/OpenStreetMap 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "oak-17",
+  "nombre": "98th Avenue (Cherry St - Birch St)",
+  "lat": 37.74669,
+  "lon": -122.16565,
+  "estado": "multas",
+  "limite_mph": 30,
+  "precision": "tramo",
+  "fuente": "City of Oakland / OakDOT — Speed Safety Cameras Background & FAQ - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "oak-18",
+  "nombre": "Bancroft Avenue (61st Ave - 62nd Ave)",
+  "lat": 37.77043,
+  "lon": -122.18836,
+  "estado": "multas",
+  "limite_mph": 30,
+  "precision": "tramo",
+  "fuente": "City of Oakland / OakDOT — Speed Safety Cameras Background & FAQ - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ }
+]

@@ -1,0 +1,200 @@
+[
+ {
+  "id": "sem-sf-01",
+  "nombre": "6th St & Bryant St",
+  "lat": 37.77604,
+  "lon": -122.40252,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": null,
+  "fuente": "SFMTA — 'Red Light Camera and Transit Only Lane Enforcement' (sfmta.com), lista oficial consultada 2026-11-04"
+ },
+ {
+  "id": "sem-sf-02",
+  "nombre": "19th Ave & Sloat Blvd",
+  "lat": 37.7342,
+  "lon": -122.47525,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": null,
+  "fuente": "SFMTA — 'Red Light Camera and Transit Only Lane Enforcement' (sfmta.com), lista oficial consultada 2026-11-04"
+ },
+ {
+  "id": "sem-sf-03",
+  "nombre": "Fell St & Masonic Ave",
+  "lat": 37.77299,
+  "lon": -122.4459,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": null,
+  "fuente": "SFMTA — 'Red Light Camera and Transit Only Lane Enforcement' (sfmta.com), lista oficial consultada 2026-11-04"
+ },
+ {
+  "id": "sem-sf-04",
+  "nombre": "Hayes St & Polk St",
+  "lat": 37.77751,
+  "lon": -122.41804,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": null,
+  "fuente": "SFMTA — 'Red Light Camera and Transit Only Lane Enforcement' (sfmta.com), lista oficial consultada 2026-11-04"
+ },
+ {
+  "id": "sem-sf-05",
+  "nombre": "Market St & Octavia Blvd",
+  "lat": 37.77197,
+  "lon": -122.4234,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": null,
+  "fuente": "SFMTA — 'Red Light Camera and Transit Only Lane Enforcement' (sfmta.com), lista oficial consultada 2026-11-04"
+ },
+ {
+  "id": "sem-sf-06",
+  "nombre": "Oak St & Octavia Blvd",
+  "lat": 37.77483,
+  "lon": -122.42406,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": null,
+  "fuente": "SFMTA — 'Red Light Camera and Transit Only Lane Enforcement' (sfmta.com), lista oficial consultada 2026-11-04"
+ },
+ {
+  "id": "sem-sf-07",
+  "nombre": "Park Presidio Blvd & Lake St",
+  "lat": 37.78631,
+  "lon": -122.47273,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": null,
+  "fuente": "SFMTA — 'Red Light Camera and Transit Only Lane Enforcement' (sfmta.com), lista oficial consultada 2026-11-04"
+ },
+ {
+  "id": "sem-sf-08",
+  "nombre": "South Van Ness Ave & 14th St",
+  "lat": 37.76841,
+  "lon": -122.4178,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": null,
+  "fuente": "SFMTA — 'Red Light Camera and Transit Only Lane Enforcement' (sfmta.com), lista oficial consultada 2026-11-04"
+ },
+ {
+  "id": "sem-sf-09",
+  "nombre": "4th St & Harrison St",
+  "lat": 37.78079,
+  "lon": -122.39962,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": null,
+  "fuente": "SFMTA — 'Red Light Camera and Transit Only Lane Enforcement' (sfmta.com), lista oficial consultada 2026-11-04"
+ },
+ {
+  "id": "sem-sf-10",
+  "nombre": "6th St & Folsom St",
+  "lat": 37.7785,
+  "lon": -122.40561,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": null,
+  "fuente": "SFMTA — 'Red Light Camera and Transit Only Lane Enforcement' (sfmta.com), lista oficial consultada 2026-11-04"
+ },
+ {
+  "id": "sem-sf-11",
+  "nombre": "8th St & Folsom St",
+  "lat": 37.77499,
+  "lon": -122.41006,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": null,
+  "fuente": "SFMTA — 'Red Light Camera and Transit Only Lane Enforcement' (sfmta.com), lista oficial consultada 2026-11-04"
+ },
+ {
+  "id": "sem-sf-12",
+  "nombre": "Divisadero St & Bush St",
+  "lat": 37.78617,
+  "lon": -122.44011,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": null,
+  "fuente": "SFMTA — 'Red Light Camera and Transit Only Lane Enforcement' (sfmta.com), lista oficial consultada 2026-11-04"
+ },
+ {
+  "id": "sem-sf-13",
+  "nombre": "Van Ness Ave & Broadway",
+  "lat": 37.79575,
+  "lon": -122.4233,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": null,
+  "fuente": "SFMTA — 'Red Light Camera and Transit Only Lane Enforcement' (sfmta.com), lista oficial consultada 2026-11-04"
+ },
+ {
+  "id": "sem-sf-14",
+  "nombre": "Divisadero St & Oak St",
+  "lat": 37.77314,
+  "lon": -122.43738,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": null,
+  "fuente": "SFMTA — 'Red Light Camera and Transit Only Lane Enforcement' (sfmta.com): expansión activada el 2026-11-15, consultada 2026-12-08"
+ },
+ {
+  "id": "sem-sf-15",
+  "nombre": "Geary Blvd & Gough St",
+  "lat": 37.78542,
+  "lon": -122.4247,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": null,
+  "fuente": "SFMTA — 'Red Light Camera and Transit Only Lane Enforcement' (sfmta.com): expansión activada el 2026-11-15, consultada 2026-12-08"
+ },
+ {
+  "id": "sem-sf-16",
+  "nombre": "Golden Gate Ave & Franklin St",
+  "lat": 37.78082,
+  "lon": -122.42209,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": null,
+  "fuente": "SFMTA — 'Red Light Camera and Transit Only Lane Enforcement' (sfmta.com): expansión activada el 2026-11-15, consultada 2026-12-08"
+ },
+ {
+  "id": "sem-sf-17",
+  "nombre": "Gough St & Oak St",
+  "lat": 37.77502,
+  "lon": -122.4226,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": null,
+  "fuente": "SFMTA — 'Red Light Camera and Transit Only Lane Enforcement' (sfmta.com): expansión activada el 2026-11-15, consultada 2026-12-08"
+ },
+ {
+  "id": "sem-sf-18",
+  "nombre": "Harrison St & 6th St",
+  "lat": 37.77727,
+  "lon": -122.40407,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": null,
+  "fuente": "SFMTA — 'Red Light Camera and Transit Only Lane Enforcement' (sfmta.com): expansión activada el 2026-11-15, consultada 2026-12-08"
+ }
+]

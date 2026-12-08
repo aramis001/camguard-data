@@ -1,0 +1,332 @@
+[
+ {
+  "id": "sj-01",
+  "nombre": "Alum Rock Ave near Kentucky Pl",
+  "lat": 37.35392,
+  "lon": -121.85324,
+  "estado": "proxima",
+  "limite_mph": null,
+  "precision": "interseccion",
+  "fuente": "San José DOT - capa GIS oficial 'Speed Safety Cameras' (geo.sanjoseca.gov, MapServer capa 26); coordenadas publicadas por la ciudad, consultadas 2026-11-04"
+ },
+ {
+  "id": "sj-02",
+  "nombre": "E Santa Clara St at Roosevelt Park",
+  "lat": 37.34366,
+  "lon": -121.8748,
+  "estado": "proxima",
+  "limite_mph": null,
+  "precision": "interseccion",
+  "fuente": "San José DOT - capa GIS oficial 'Speed Safety Cameras' (geo.sanjoseca.gov, MapServer capa 26); coordenadas publicadas por la ciudad, consultadas 2026-11-04"
+ },
+ {
+  "id": "sj-03",
+  "nombre": "Blossom Hill Rd near Park Ln",
+  "lat": 37.25149,
+  "lon": -121.81201,
+  "estado": "proxima",
+  "limite_mph": null,
+  "precision": "interseccion",
+  "fuente": "San José DOT - capa GIS oficial 'Speed Safety Cameras' (geo.sanjoseca.gov, MapServer capa 26); coordenadas publicadas por la ciudad, consultadas 2026-11-04"
+ },
+ {
+  "id": "sj-04",
+  "nombre": "Blossom Hill Rd near Shadowcrest Way",
+  "lat": 37.25061,
+  "lon": -121.8428,
+  "estado": "proxima",
+  "limite_mph": null,
+  "precision": "interseccion",
+  "fuente": "San José DOT - capa GIS oficial 'Speed Safety Cameras' (geo.sanjoseca.gov, MapServer capa 26); coordenadas publicadas por la ciudad, consultadas 2026-11-04"
+ },
+ {
+  "id": "sj-05",
+  "nombre": "Branham Ln near Sutcliff Ave",
+  "lat": 37.25749,
+  "lon": -121.8942,
+  "estado": "proxima",
+  "limite_mph": null,
+  "precision": "interseccion",
+  "fuente": "San José DOT - capa GIS oficial 'Speed Safety Cameras' (geo.sanjoseca.gov, MapServer capa 26); coordenadas publicadas por la ciudad, consultadas 2026-11-04"
+ },
+ {
+  "id": "sj-06",
+  "nombre": "Camden Ave near Nelson Way",
+  "lat": 37.25776,
+  "lon": -121.91634,
+  "estado": "proxima",
+  "limite_mph": null,
+  "precision": "interseccion",
+  "fuente": "San José DOT - capa GIS oficial 'Speed Safety Cameras' (geo.sanjoseca.gov, MapServer capa 26); coordenadas publicadas por la ciudad, consultadas 2026-11-04"
+ },
+ {
+  "id": "sj-07",
+  "nombre": "N Capitol Ave near Via Cinco de Mayo",
+  "lat": 37.40142,
+  "lon": -121.87918,
+  "estado": "proxima",
+  "limite_mph": null,
+  "precision": "interseccion",
+  "fuente": "San José DOT - capa GIS oficial 'Speed Safety Cameras' (geo.sanjoseca.gov, MapServer capa 26); coordenadas publicadas por la ciudad, consultadas 2026-11-04"
+ },
+ {
+  "id": "sj-08",
+  "nombre": "N Capitol Ave near Madden Ave",
+  "lat": 37.36557,
+  "lon": -121.83849,
+  "estado": "proxima",
+  "limite_mph": null,
+  "precision": "interseccion",
+  "fuente": "San José DOT - capa GIS oficial 'Speed Safety Cameras' (geo.sanjoseca.gov, MapServer capa 26); coordenadas publicadas por la ciudad, consultadas 2026-11-04"
+ },
+ {
+  "id": "sj-09",
+  "nombre": "N 1st St near Innovation Dr",
+  "lat": 37.39989,
+  "lon": -121.93797,
+  "estado": "proxima",
+  "limite_mph": null,
+  "precision": "interseccion",
+  "fuente": "San José DOT - capa GIS oficial 'Speed Safety Cameras' (geo.sanjoseca.gov, MapServer capa 26); coordenadas publicadas por la ciudad, consultadas 2026-11-04"
+ },
+ {
+  "id": "sj-10",
+  "nombre": "Curtner Ave near Celestine Ave",
+  "lat": 37.29061,
+  "lon": -121.88556,
+  "estado": "proxima",
+  "limite_mph": null,
+  "precision": "interseccion",
+  "fuente": "San José DOT - capa GIS oficial 'Speed Safety Cameras' (geo.sanjoseca.gov, MapServer capa 26); coordenadas publicadas por la ciudad, consultadas 2026-11-04"
+ },
+ {
+  "id": "sj-11",
+  "nombre": "Curtner Ave near Communications Hill Blvd",
+  "lat": 37.29938,
+  "lon": -121.86755,
+  "estado": "proxima",
+  "limite_mph": null,
+  "precision": "interseccion",
+  "fuente": "San José DOT - capa GIS oficial 'Speed Safety Cameras' (geo.sanjoseca.gov, MapServer capa 26); coordenadas publicadas por la ciudad, consultadas 2026-11-04"
+ },
+ {
+  "id": "sj-12",
+  "nombre": "Tully Rd near La Ragione Ave",
+  "lat": 37.31024,
+  "lon": -121.8442,
+  "estado": "proxima",
+  "limite_mph": null,
+  "precision": "interseccion",
+  "fuente": "San José DOT - capa GIS oficial 'Speed Safety Cameras' (geo.sanjoseca.gov, MapServer capa 26); coordenadas publicadas por la ciudad, consultadas 2026-11-04"
+ },
+ {
+  "id": "sj-13",
+  "nombre": "Tully Rd near Eastridge",
+  "lat": 37.32732,
+  "lon": -121.81859,
+  "estado": "proxima",
+  "limite_mph": null,
+  "precision": "interseccion",
+  "fuente": "San José DOT - capa GIS oficial 'Speed Safety Cameras' (geo.sanjoseca.gov, MapServer capa 26); coordenadas publicadas por la ciudad, consultadas 2026-11-04"
+ },
+ {
+  "id": "sj-14",
+  "nombre": "Tully Rd near Coconut Dr",
+  "lat": 37.33634,
+  "lon": -121.79659,
+  "estado": "proxima",
+  "limite_mph": null,
+  "precision": "interseccion",
+  "fuente": "San José DOT - capa GIS oficial 'Speed Safety Cameras' (geo.sanjoseca.gov, MapServer capa 26); coordenadas publicadas por la ciudad, consultadas 2026-11-04"
+ },
+ {
+  "id": "sj-15",
+  "nombre": "Hillsdale Ave near San Clemente Ave",
+  "lat": 37.26918,
+  "lon": -121.90015,
+  "estado": "proxima",
+  "limite_mph": null,
+  "precision": "interseccion",
+  "fuente": "San José DOT - capa GIS oficial 'Speed Safety Cameras' (geo.sanjoseca.gov, MapServer capa 26); coordenadas publicadas por la ciudad, consultadas 2026-11-04"
+ },
+ {
+  "id": "sj-16",
+  "nombre": "S Jackson Ave near Kammerer Ave",
+  "lat": 37.35401,
+  "lon": -121.83925,
+  "estado": "proxima",
+  "limite_mph": null,
+  "precision": "interseccion",
+  "fuente": "San José DOT - capa GIS oficial 'Speed Safety Cameras' (geo.sanjoseca.gov, MapServer capa 26); coordenadas publicadas por la ciudad, consultadas 2026-11-04"
+ },
+ {
+  "id": "sj-17",
+  "nombre": "McKee Rd near Giovanni Ct",
+  "lat": 37.37216,
+  "lon": -121.83995,
+  "estado": "proxima",
+  "limite_mph": null,
+  "precision": "interseccion",
+  "fuente": "San José DOT - capa GIS oficial 'Speed Safety Cameras' (geo.sanjoseca.gov, MapServer capa 26); coordenadas publicadas por la ciudad, consultadas 2026-11-04"
+ },
+ {
+  "id": "sj-18",
+  "nombre": "McKee Rd near Ann Darling Dr",
+  "lat": 37.35706,
+  "lon": -121.86224,
+  "estado": "proxima",
+  "limite_mph": null,
+  "precision": "interseccion",
+  "fuente": "San José DOT - capa GIS oficial 'Speed Safety Cameras' (geo.sanjoseca.gov, MapServer capa 26); coordenadas publicadas por la ciudad, consultadas 2026-11-04"
+ },
+ {
+  "id": "sj-19",
+  "nombre": "McLaughlin Ave near Cheswick Dr",
+  "lat": 37.30971,
+  "lon": -121.83126,
+  "estado": "proxima",
+  "limite_mph": null,
+  "precision": "interseccion",
+  "fuente": "San José DOT - capa GIS oficial 'Speed Safety Cameras' (geo.sanjoseca.gov, MapServer capa 26); coordenadas publicadas por la ciudad, consultadas 2026-11-04"
+ },
+ {
+  "id": "sj-20",
+  "nombre": "Camden Ave near Redmond Ave",
+  "lat": 37.22282,
+  "lon": -121.85536,
+  "estado": "proxima",
+  "limite_mph": null,
+  "precision": "interseccion",
+  "fuente": "San José DOT - capa GIS oficial 'Speed Safety Cameras' (geo.sanjoseca.gov, MapServer capa 26); coordenadas publicadas por la ciudad, consultadas 2026-11-04"
+ },
+ {
+  "id": "sj-21",
+  "nombre": "Monterey Rd near Stauffer Blvd",
+  "lat": 37.30655,
+  "lon": -121.86411,
+  "estado": "proxima",
+  "limite_mph": null,
+  "precision": "interseccion",
+  "fuente": "San José DOT - capa GIS oficial 'Speed Safety Cameras' (geo.sanjoseca.gov, MapServer capa 26); coordenadas publicadas por la ciudad, consultadas 2026-11-04"
+ },
+ {
+  "id": "sj-22",
+  "nombre": "Monterey Rd near Southside Dr",
+  "lat": 37.28547,
+  "lon": -121.84297,
+  "estado": "proxima",
+  "limite_mph": null,
+  "precision": "interseccion",
+  "fuente": "San José DOT - capa GIS oficial 'Speed Safety Cameras' (geo.sanjoseca.gov, MapServer capa 26); coordenadas publicadas por la ciudad, consultadas 2026-11-04"
+ },
+ {
+  "id": "sj-23",
+  "nombre": "Monterey Rd near Grandwell Way",
+  "lat": 37.2508,
+  "lon": -121.79434,
+  "estado": "proxima",
+  "limite_mph": null,
+  "precision": "interseccion",
+  "fuente": "San José DOT - capa GIS oficial 'Speed Safety Cameras' (geo.sanjoseca.gov, MapServer capa 26); coordenadas publicadas por la ciudad, consultadas 2026-11-04"
+ },
+ {
+  "id": "sj-24",
+  "nombre": "Quimby Rd near Smithers Dr",
+  "lat": 37.32504,
+  "lon": -121.80339,
+  "estado": "proxima",
+  "limite_mph": null,
+  "precision": "interseccion",
+  "fuente": "San José DOT - capa GIS oficial 'Speed Safety Cameras' (geo.sanjoseca.gov, MapServer capa 26); coordenadas publicadas por la ciudad, consultadas 2026-11-04"
+ },
+ {
+  "id": "sj-25",
+  "nombre": "Santa Teresa Blvd near Ashburton Dr",
+  "lat": 37.23692,
+  "lon": -121.81379,
+  "estado": "proxima",
+  "limite_mph": null,
+  "precision": "interseccion",
+  "fuente": "San José DOT - capa GIS oficial 'Speed Safety Cameras' (geo.sanjoseca.gov, MapServer capa 26); coordenadas publicadas por la ciudad, consultadas 2026-11-04"
+ },
+ {
+  "id": "sj-26",
+  "nombre": "Santa Teresa Blvd near Cheltenham Pl",
+  "lat": 37.22257,
+  "lon": -121.76373,
+  "estado": "proxima",
+  "limite_mph": null,
+  "precision": "interseccion",
+  "fuente": "San José DOT - capa GIS oficial 'Speed Safety Cameras' (geo.sanjoseca.gov, MapServer capa 26); coordenadas publicadas por la ciudad, consultadas 2026-11-04"
+ },
+ {
+  "id": "sj-27",
+  "nombre": "Saratoga Ave near Los Felice Dr",
+  "lat": 37.2967,
+  "lon": -121.98633,
+  "estado": "proxima",
+  "limite_mph": null,
+  "precision": "interseccion",
+  "fuente": "San José DOT - capa GIS oficial 'Speed Safety Cameras' (geo.sanjoseca.gov, MapServer capa 26); coordenadas publicadas por la ciudad, consultadas 2026-11-04"
+ },
+ {
+  "id": "sj-28",
+  "nombre": "Saratoga Ave near Borina Dr",
+  "lat": 37.30973,
+  "lon": -121.97743,
+  "estado": "proxima",
+  "limite_mph": null,
+  "precision": "interseccion",
+  "fuente": "San José DOT - capa GIS oficial 'Speed Safety Cameras' (geo.sanjoseca.gov, MapServer capa 26); coordenadas publicadas por la ciudad, consultadas 2026-11-04"
+ },
+ {
+  "id": "sj-29",
+  "nombre": "Story Rd near McCreery Ave",
+  "lat": 37.34391,
+  "lon": -121.83718,
+  "estado": "proxima",
+  "limite_mph": null,
+  "precision": "interseccion",
+  "fuente": "San José DOT - capa GIS oficial 'Speed Safety Cameras' (geo.sanjoseca.gov, MapServer capa 26); coordenadas publicadas por la ciudad, consultadas 2026-11-04"
+ },
+ {
+  "id": "sj-30",
+  "nombre": "Story Rd near Coyote Creek",
+  "lat": 37.32672,
+  "lon": -121.86324,
+  "estado": "proxima",
+  "limite_mph": null,
+  "precision": "interseccion",
+  "fuente": "San José DOT - capa GIS oficial 'Speed Safety Cameras' (geo.sanjoseca.gov, MapServer capa 26); coordenadas publicadas por la ciudad, consultadas 2026-11-04"
+ },
+ {
+  "id": "sj-31",
+  "nombre": "White Rd near Sienna Dr",
+  "lat": 37.35193,
+  "lon": -121.81532,
+  "estado": "proxima",
+  "limite_mph": null,
+  "precision": "interseccion",
+  "fuente": "San José DOT - capa GIS oficial 'Speed Safety Cameras' (geo.sanjoseca.gov, MapServer capa 26); coordenadas publicadas por la ciudad, consultadas 2026-11-04"
+ },
+ {
+  "id": "sj-32",
+  "nombre": "White Rd near Cunningham Park",
+  "lat": 37.34224,
+  "lon": -121.80657,
+  "estado": "proxima",
+  "limite_mph": null,
+  "precision": "interseccion",
+  "fuente": "San José DOT - capa GIS oficial 'Speed Safety Cameras' (geo.sanjoseca.gov, MapServer capa 26); coordenadas publicadas por la ciudad, consultadas 2026-11-04"
+ },
+ {
+  "id": "sj-33",
+  "nombre": "White Rd near Westgrove Ln",
+  "lat": 37.31805,
+  "lon": -121.79408,
+  "estado": "proxima",
+  "limite_mph": null,
+  "precision": "interseccion",
+  "fuente": "San José DOT - capa GIS oficial 'Speed Safety Cameras' (geo.sanjoseca.gov, MapServer capa 26); coordenadas publicadas por la ciudad, consultadas 2026-11-04"
+ }
+]

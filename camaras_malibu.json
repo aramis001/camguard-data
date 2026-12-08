@@ -1,0 +1,52 @@
+[
+ {
+  "id": "mal-01",
+  "nombre": "Pacific Coast Highway & Decker Road",
+  "lat": 34.04148,
+  "lon": -118.8945,
+  "estado": "warnings",
+  "limite_mph": 55,
+  "precision": "interseccion",
+  "fuente": "City of Malibu — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (intersección geocodificada)"
+ },
+ {
+  "id": "mal-02",
+  "nombre": "Pacific Coast Highway & Morning View Drive",
+  "lat": 34.02025,
+  "lon": -118.82781,
+  "estado": "warnings",
+  "limite_mph": 50,
+  "precision": "interseccion",
+  "fuente": "City of Malibu — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (intersección geocodificada)"
+ },
+ {
+  "id": "mal-03",
+  "nombre": "Pacific Coast Highway & Latigo Canyon Road",
+  "lat": 34.03002,
+  "lon": -118.75462,
+  "estado": "warnings",
+  "limite_mph": 50,
+  "precision": "interseccion",
+  "fuente": "City of Malibu — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (intersección geocodificada)"
+ },
+ {
+  "id": "mal-04",
+  "nombre": "Pacific Coast Highway (Carbon Beach Terrace - Carbon Canyon Road)",
+  "lat": 34.03871,
+  "lon": -118.65508,
+  "estado": "warnings",
+  "limite_mph": 45,
+  "precision": "tramo",
+  "fuente": "City of Malibu — Speed Safety Cameras - lista oficial; geocodificado con OpenStreetMap (geometría vía Nominatim) y OpenStreetMap (Overpass, nodo compartido) 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "mal-05",
+  "nombre": "Pacific Coast Highway & Tuna Canyon Road",
+  "lat": 34.03946,
+  "lon": -118.58947,
+  "estado": "warnings",
+  "limite_mph": 45,
+  "precision": "interseccion",
+  "fuente": "City of Malibu — Speed Safety Cameras - lista oficial; geocodificado con OpenStreetMap (geometría vía Nominatim) 2026-11-04 (intersección geocodificada)"
+ }
+]

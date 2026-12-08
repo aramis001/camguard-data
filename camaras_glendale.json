@@ -1,0 +1,92 @@
+[
+ {
+  "id": "gle-01",
+  "nombre": "Glendale Avenue (Glenoaks Boulevard - Verdugo Road)",
+  "lat": 34.16003,
+  "lon": -118.23803,
+  "estado": "proxima",
+  "limite_mph": 30,
+  "precision": "tramo",
+  "fuente": "City of Glendale — Glendale Speed Safety Program (página oficial vigente, consultada 2026-12-08); límites de velocidad según Speed Safety System Impact Report adoptado; geocodificado 2026-12-08 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "gle-02",
+  "nombre": "Brand Boulevard (Acacia Avenue - Palmer Avenue)",
+  "lat": 34.1335,
+  "lon": -118.25488,
+  "estado": "proxima",
+  "limite_mph": 25,
+  "precision": "tramo",
+  "fuente": "City of Glendale — Glendale Speed Safety Program (página oficial vigente, consultada 2026-12-08); límites de velocidad según Speed Safety System Impact Report adoptado; geocodificado 2026-12-08 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "gle-03",
+  "nombre": "Glenoaks Boulevard (Central Avenue - Pacific Avenue)",
+  "lat": 34.15938,
+  "lon": -118.26093,
+  "estado": "proxima",
+  "limite_mph": 40,
+  "precision": "tramo",
+  "fuente": "City of Glendale — Glendale Speed Safety Program (página oficial vigente, consultada 2026-12-08); límites de velocidad según Speed Safety System Impact Report adoptado; geocodificado 2026-12-08 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "gle-04",
+  "nombre": "San Fernando Road (Salem Street - Wilson Avenue)",
+  "lat": 34.14842,
+  "lon": -118.27266,
+  "estado": "proxima",
+  "limite_mph": 35,
+  "precision": "tramo",
+  "fuente": "City of Glendale — Glendale Speed Safety Program (página oficial vigente, consultada 2026-12-08); límites de velocidad según Speed Safety System Impact Report adoptado; geocodificado 2026-12-08 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "gle-05",
+  "nombre": "Glenoaks Boulevard (Rosedale Avenue - Willard Avenue)",
+  "lat": 34.16592,
+  "lon": -118.2827,
+  "estado": "proxima",
+  "limite_mph": 40,
+  "precision": "tramo",
+  "fuente": "City of Glendale — Glendale Speed Safety Program (página oficial vigente, consultada 2026-12-08); límites de velocidad según Speed Safety System Impact Report adoptado; geocodificado 2026-12-08 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "gle-06",
+  "nombre": "Glenoaks Boulevard (Western Avenue - Justin Avenue)",
+  "lat": 34.17037,
+  "lon": -118.28879,
+  "estado": "proxima",
+  "limite_mph": 40,
+  "precision": "tramo",
+  "fuente": "City of Glendale — Glendale Speed Safety Program (página oficial vigente, consultada 2026-12-08); límites de velocidad según Speed Safety System Impact Report adoptado; geocodificado 2026-12-08 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "gle-07",
+  "nombre": "Brand Boulevard (Broadway - Harvard Street)",
+  "lat": 34.14534,
+  "lon": -118.25502,
+  "estado": "proxima",
+  "limite_mph": 25,
+  "precision": "tramo",
+  "fuente": "City of Glendale — Glendale Speed Safety Program (página oficial vigente, consultada 2026-12-08); límites de velocidad según Speed Safety System Impact Report adoptado; geocodificado 2026-12-08 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "gle-08",
+  "nombre": "Central Avenue (California Avenue - Lexington Drive)",
+  "lat": 34.15082,
+  "lon": -118.25791,
+  "estado": "proxima",
+  "limite_mph": 35,
+  "precision": "tramo",
+  "fuente": "City of Glendale — Glendale Speed Safety Program (página oficial vigente, consultada 2026-12-08); límites de velocidad según Speed Safety System Impact Report adoptado; geocodificado 2026-12-08 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "gle-09",
+  "nombre": "Chevy Chase Drive (Sinclair Avenue - Glenoaks Boulevard)",
+  "lat": 34.15273,
+  "lon": -118.23084,
+  "estado": "proxima",
+  "limite_mph": 30,
+  "precision": "tramo",
+  "fuente": "City of Glendale — Glendale Speed Safety Program (página oficial vigente, consultada 2026-12-08); límites de velocidad según Speed Safety System Impact Report adoptado; geocodificado 2026-12-08 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ }
+]

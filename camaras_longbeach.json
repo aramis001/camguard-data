@@ -1,0 +1,182 @@
+[
+ {
+  "id": "lb-01",
+  "nombre": "Artesia Boulevard (Harbor Ave - Butler Ave)",
+  "lat": 33.87428,
+  "lon": -118.20204,
+  "estado": "warnings",
+  "limite_mph": null,
+  "precision": "tramo",
+  "fuente": "City of Long Beach, Public Works — Speed Safety System - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "lb-02",
+  "nombre": "Second Street (Bay Shore Ave - Appian Way)",
+  "lat": 33.75727,
+  "lon": -118.12472,
+  "estado": "warnings",
+  "limite_mph": null,
+  "precision": "tramo",
+  "fuente": "City of Long Beach, Public Works — Speed Safety System - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "lb-03",
+  "nombre": "Pacific Avenue (Willow St - Pacific Coast Hwy)",
+  "lat": 33.79712,
+  "lon": -118.19372,
+  "estado": "warnings",
+  "limite_mph": null,
+  "precision": "tramo",
+  "fuente": "City of Long Beach, Public Works — Speed Safety System - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "lb-04",
+  "nombre": "7th Street (Cherry Ave - Termino Ave)",
+  "lat": 33.77533,
+  "lon": -118.15677,
+  "estado": "warnings",
+  "limite_mph": null,
+  "precision": "tramo",
+  "fuente": "City of Long Beach, Public Works — Speed Safety System - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "lb-05",
+  "nombre": "Atlantic Avenue (Los Angeles River - Artesia Blvd)",
+  "lat": 33.87438,
+  "lon": -118.18615,
+  "estado": "warnings",
+  "limite_mph": null,
+  "precision": "tramo",
+  "fuente": "City of Long Beach, Public Works — Speed Safety System Impact Report (adoptado 2025-12-16) - lista oficial; geocodificado con US Census Geocoder (punto en el extremo de Artesia Blvd, donde está instalado el dispositivo)"
+ },
+ {
+  "id": "lb-06",
+  "nombre": "Long Beach Boulevard (Victoria St - Market St)",
+  "lat": 33.85955,
+  "lon": -118.19826,
+  "estado": "warnings",
+  "limite_mph": null,
+  "precision": "tramo",
+  "fuente": "City of Long Beach, Public Works — Speed Safety System - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "lb-07",
+  "nombre": "Ocean Boulevard (Pacific Ave - Atlantic Ave)",
+  "lat": 33.76676,
+  "lon": -118.18937,
+  "estado": "warnings",
+  "limite_mph": null,
+  "precision": "tramo",
+  "fuente": "City of Long Beach, Public Works — Speed Safety System - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "lb-08",
+  "nombre": "Willow Street (Pacific Ave - Atlantic Ave)",
+  "lat": 33.80439,
+  "lon": -118.18936,
+  "estado": "warnings",
+  "limite_mph": null,
+  "precision": "tramo",
+  "fuente": "City of Long Beach, Public Works — Speed Safety System - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "lb-09",
+  "nombre": "Anaheim Street (Redondo Ave - Termino Ave)",
+  "lat": 33.78259,
+  "lon": -118.14915,
+  "estado": "warnings",
+  "limite_mph": null,
+  "precision": "tramo",
+  "fuente": "City of Long Beach, Public Works — Speed Safety System - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "lb-10",
+  "nombre": "Shoreline Drive (Pine Ave - Ocean Blvd)",
+  "lat": 33.76457,
+  "lon": -118.18798,
+  "estado": "warnings",
+  "limite_mph": null,
+  "precision": "tramo",
+  "fuente": "City of Long Beach, Public Works — Speed Safety System - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "lb-11",
+  "nombre": "Ocean Boulevard (Alamitos Ave - Orange Ave)",
+  "lat": 33.76614,
+  "lon": -118.18008,
+  "estado": "warnings",
+  "limite_mph": null,
+  "precision": "tramo",
+  "fuente": "City of Long Beach, Public Works — Speed Safety System - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "lb-12",
+  "nombre": "7th Street (Park Ave - Santiago Ave)",
+  "lat": 33.77533,
+  "lon": -118.13292,
+  "estado": "warnings",
+  "limite_mph": null,
+  "precision": "tramo",
+  "fuente": "City of Long Beach, Public Works — Speed Safety System - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "lb-13",
+  "nombre": "Bellflower Boulevard (Stearns St - Willow St)",
+  "lat": 33.79965,
+  "lon": -118.1253,
+  "estado": "warnings",
+  "limite_mph": null,
+  "precision": "tramo",
+  "fuente": "City of Long Beach, Public Works — Speed Safety System - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "lb-14",
+  "nombre": "Cherry Avenue (Wardlow Rd - Bixby Rd)",
+  "lat": 33.82281,
+  "lon": -118.16759,
+  "estado": "warnings",
+  "limite_mph": null,
+  "precision": "tramo",
+  "fuente": "City of Long Beach, Public Works — Speed Safety System - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "lb-15",
+  "nombre": "Anaheim Street (Atlantic Ave - Walnut Ave)",
+  "lat": 33.7826,
+  "lon": -118.1785,
+  "estado": "warnings",
+  "limite_mph": null,
+  "precision": "tramo",
+  "fuente": "City of Long Beach, Public Works — Speed Safety System - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "lb-16",
+  "nombre": "Santa Fe Avenue (Pacific Coast Hwy - 21st St)",
+  "lat": 33.79258,
+  "lon": -118.21545,
+  "estado": "warnings",
+  "limite_mph": null,
+  "precision": "tramo",
+  "fuente": "City of Long Beach, Public Works — Speed Safety System - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "lb-17",
+  "nombre": "Long Beach Boulevard (San Antonio Dr - 45th St)",
+  "lat": 33.83683,
+  "lon": -118.19019,
+  "estado": "warnings",
+  "limite_mph": null,
+  "precision": "tramo",
+  "fuente": "City of Long Beach, Public Works — Speed Safety System - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "lb-18",
+  "nombre": "Long Beach Boulevard (Artesia Blvd - 70th St)",
+  "lat": 33.8775,
+  "lon": -118.20371,
+  "estado": "warnings",
+  "limite_mph": null,
+  "precision": "tramo",
+  "fuente": "City of Long Beach, Public Works — Speed Safety System - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ }
+]

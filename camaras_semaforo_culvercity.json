@@ -1,0 +1,134 @@
+[
+ {
+  "id": "sem-cc-01",
+  "nombre": "Washington Blvd & Beethoven St",
+  "lat": 33.99506,
+  "lon": -118.43812,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": null,
+  "fuente": "Culver City — lista derivada de documentos oficiales del Concejo: staff report File #16-440 (12-dic-2016) y cambios aprobados en el mismo item; programa activo confirmado en boletin oficial 23-sep-2024 (12 intersecciones) e informe CCPD Q2 2026 (20 camaras operativas). La ciudad no mantiene una pagina-lista vigente."
+ },
+ {
+  "id": "sem-cc-02",
+  "nombre": "Washington Pl & Centinela Ave",
+  "lat": 33.99945,
+  "lon": -118.43033,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": null,
+  "fuente": "Culver City — lista derivada de documentos oficiales del Concejo: staff report File #16-440 (12-dic-2016) y cambios aprobados en el mismo item; programa activo confirmado en boletin oficial 23-sep-2024 (12 intersecciones) e informe CCPD Q2 2026 (20 camaras operativas). La ciudad no mantiene una pagina-lista vigente."
+ },
+ {
+  "id": "sem-cc-03",
+  "nombre": "Washington Blvd & La Cienega Blvd",
+  "lat": 34.03248,
+  "lon": -118.37432,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": null,
+  "fuente": "Culver City — lista derivada de documentos oficiales del Concejo: staff report File #16-440 (12-dic-2016) y cambios aprobados en el mismo item; programa activo confirmado en boletin oficial 23-sep-2024 (12 intersecciones) e informe CCPD Q2 2026 (20 camaras operativas). La ciudad no mantiene una pagina-lista vigente."
+ },
+ {
+  "id": "sem-cc-04",
+  "nombre": "Jefferson Blvd & Duquesne Ave",
+  "lat": 34.01675,
+  "lon": -118.388,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": null,
+  "fuente": "Culver City — lista derivada de documentos oficiales del Concejo: staff report File #16-440 (12-dic-2016) y cambios aprobados en el mismo item; programa activo confirmado en boletin oficial 23-sep-2024 (12 intersecciones) e informe CCPD Q2 2026 (20 camaras operativas). La ciudad no mantiene una pagina-lista vigente."
+ },
+ {
+  "id": "sem-cc-05",
+  "nombre": "Jefferson Blvd & Overland Ave",
+  "lat": 34.00414,
+  "lon": -118.39342,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": null,
+  "fuente": "Culver City — lista derivada de documentos oficiales del Concejo: staff report File #16-440 (12-dic-2016) y cambios aprobados en el mismo item; programa activo confirmado en boletin oficial 23-sep-2024 (12 intersecciones) e informe CCPD Q2 2026 (20 camaras operativas). La ciudad no mantiene una pagina-lista vigente."
+ },
+ {
+  "id": "sem-cc-06",
+  "nombre": "Jefferson Blvd & Cota St",
+  "lat": 33.99996,
+  "lon": -118.39546,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": null,
+  "fuente": "Culver City — lista derivada de documentos oficiales del Concejo: staff report File #16-440 (12-dic-2016) y cambios aprobados en el mismo item; programa activo confirmado en boletin oficial 23-sep-2024 (12 intersecciones) e informe CCPD Q2 2026 (20 camaras operativas). La ciudad no mantiene una pagina-lista vigente."
+ },
+ {
+  "id": "sem-cc-07",
+  "nombre": "Sepulveda Blvd & Slauson Ave",
+  "lat": 33.98853,
+  "lon": -118.3953,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": null,
+  "fuente": "Culver City — lista derivada de documentos oficiales del Concejo: staff report File #16-440 (12-dic-2016) y cambios aprobados en el mismo item; programa activo confirmado en boletin oficial 23-sep-2024 (12 intersecciones) e informe CCPD Q2 2026 (20 camaras operativas). La ciudad no mantiene una pagina-lista vigente."
+ },
+ {
+  "id": "sem-cc-08",
+  "nombre": "Sepulveda Blvd & Green Valley Circle",
+  "lat": 33.98349,
+  "lon": -118.39476,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": null,
+  "fuente": "Culver City — lista derivada de documentos oficiales del Concejo: staff report File #16-440 (12-dic-2016) y cambios aprobados en el mismo item; programa activo confirmado en boletin oficial 23-sep-2024 (12 intersecciones) e informe CCPD Q2 2026 (20 camaras operativas). La ciudad no mantiene una pagina-lista vigente."
+ },
+ {
+  "id": "sem-cc-09",
+  "nombre": "Slauson Ave & Buckingham Pkwy",
+  "lat": 33.98898,
+  "lon": -118.38055,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": null,
+  "fuente": "Culver City — lista derivada de documentos oficiales del Concejo: staff report File #16-440 (12-dic-2016) y cambios aprobados en el mismo item; programa activo confirmado en boletin oficial 23-sep-2024 (12 intersecciones) e informe CCPD Q2 2026 (20 camaras operativas). La ciudad no mantiene una pagina-lista vigente."
+ },
+ {
+  "id": "sem-cc-10",
+  "nombre": "Washington Blvd & Overland Ave",
+  "lat": 34.01685,
+  "lon": -118.40546,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": null,
+  "fuente": "Culver City — lista derivada de documentos oficiales del Concejo: staff report File #16-440 (12-dic-2016) y cambios aprobados en el mismo item; programa activo confirmado en boletin oficial 23-sep-2024 (12 intersecciones) e informe CCPD Q2 2026 (20 camaras operativas). La ciudad no mantiene una pagina-lista vigente."
+ },
+ {
+  "id": "sem-cc-11",
+  "nombre": "Sepulveda Blvd & Washington Blvd",
+  "lat": 34.00716,
+  "lon": -118.41296,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": null,
+  "fuente": "Culver City — lista derivada de documentos oficiales del Concejo: staff report File #16-440 (12-dic-2016) y cambios aprobados en el mismo item; programa activo confirmado en boletin oficial 23-sep-2024 (12 intersecciones) e informe CCPD Q2 2026 (20 camaras operativas). La ciudad no mantiene una pagina-lista vigente."
+ },
+ {
+  "id": "sem-cc-12",
+  "nombre": "Washington Blvd & National Blvd",
+  "lat": 34.02817,
+  "lon": -118.38654,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": null,
+  "fuente": "Culver City — lista derivada de documentos oficiales del Concejo: staff report File #16-440 (12-dic-2016) y cambios aprobados en el mismo item; programa activo confirmado en boletin oficial 23-sep-2024 (12 intersecciones) e informe CCPD Q2 2026 (20 camaras operativas). La ciudad no mantiene una pagina-lista vigente."
+ }
+]

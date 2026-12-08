@@ -1,0 +1,46 @@
+[
+ {
+  "id": "sem-sj-01",
+  "nombre": "Leigh Ave & Parkmoor Ave",
+  "lat": 37.31728,
+  "lon": -121.92379,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": 486,
+  "fuente": "Ciudad de San Jose — San Jose DOT / SJPD (sanjoseca.gov), comunicado oficial de lanzamiento 2025-10-01, consultado 2026-11-04"
+ },
+ {
+  "id": "sem-sj-02",
+  "nombre": "Monterey Rd & Branham Ln",
+  "lat": 37.26809,
+  "lon": -121.82248,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": 486,
+  "fuente": "Ciudad de San Jose — San Jose DOT / SJPD (sanjoseca.gov), comunicado oficial de lanzamiento 2025-10-01, consultado 2026-11-04"
+ },
+ {
+  "id": "sem-sj-03",
+  "nombre": "Keyes St & S 3rd St",
+  "lat": 37.32074,
+  "lon": -121.87623,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": 486,
+  "fuente": "Ciudad de San Jose — San Jose DOT / SJPD (sanjoseca.gov), comunicado oficial de lanzamiento 2025-10-01, consultado 2026-11-04"
+ },
+ {
+  "id": "sem-sj-04",
+  "nombre": "S Bascom Ave & Camden Ave",
+  "lat": 37.26616,
+  "lon": -121.94102,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": 486,
+  "fuente": "Ciudad de San Jose — San Jose DOT / SJPD (sanjoseca.gov), comunicado oficial de lanzamiento 2025-10-01, consultado 2026-11-04"
+ }
+]

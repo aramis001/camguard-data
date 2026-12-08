@@ -1,0 +1,332 @@
+[
+ {
+  "id": "sf-01",
+  "nombre": "Fulton St (42nd Ave - 43rd Ave)",
+  "lat": 37.77171,
+  "lon": -122.50294,
+  "estado": "multas",
+  "limite_mph": 25,
+  "precision": "tramo",
+  "fuente": "SFMTA — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "sf-02",
+  "nombre": "Lincoln Way (27th Ave - 28th Ave)",
+  "lat": 37.765,
+  "lon": -122.48636,
+  "estado": "multas",
+  "limite_mph": 30,
+  "precision": "tramo",
+  "fuente": "SFMTA — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "sf-03",
+  "nombre": "Geary Blvd (7th Ave - 8th Ave)",
+  "lat": 37.78101,
+  "lon": -122.4659,
+  "estado": "multas",
+  "limite_mph": 25,
+  "precision": "tramo",
+  "fuente": "SFMTA — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "sf-04",
+  "nombre": "Fulton St (2nd Ave - Arguello Blvd)",
+  "lat": 37.77424,
+  "lon": -122.45893,
+  "estado": "multas",
+  "limite_mph": 25,
+  "precision": "tramo",
+  "fuente": "SFMTA — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "sf-05",
+  "nombre": "Geary Blvd (Webster St - Buchanan St)",
+  "lat": 37.7846,
+  "lon": -122.43029,
+  "estado": "multas",
+  "limite_mph": 30,
+  "precision": "tramo",
+  "fuente": "SFMTA — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "sf-06",
+  "nombre": "Turk St (Van Ness Ave - Polk St)",
+  "lat": 37.78207,
+  "lon": -122.41977,
+  "estado": "multas",
+  "limite_mph": 20,
+  "precision": "tramo",
+  "fuente": "SFMTA — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "sf-07",
+  "nombre": "Bay St (Octavia St - Gough St)",
+  "lat": 37.80362,
+  "lon": -122.42922,
+  "estado": "multas",
+  "limite_mph": 25,
+  "precision": "tramo",
+  "fuente": "SFMTA — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "sf-08",
+  "nombre": "Franklin St (Union St - Green St)",
+  "lat": 37.79788,
+  "lon": -122.42553,
+  "estado": "multas",
+  "limite_mph": 25,
+  "precision": "tramo",
+  "fuente": "SFMTA — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "sf-09",
+  "nombre": "Columbus Ave (Lombard St - Greenwich St)",
+  "lat": 37.80233,
+  "lon": -122.41309,
+  "estado": "multas",
+  "limite_mph": 20,
+  "precision": "tramo",
+  "fuente": "SFMTA — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "sf-10",
+  "nombre": "Broadway (Powell St - Stockton St)",
+  "lat": 37.79752,
+  "lon": -122.40944,
+  "estado": "multas",
+  "limite_mph": 20,
+  "precision": "tramo",
+  "fuente": "SFMTA — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "sf-11",
+  "nombre": "Embarcadero (Green St - Battery St)",
+  "lat": 37.80251,
+  "lon": -122.40049,
+  "estado": "multas",
+  "limite_mph": 30,
+  "precision": "tramo",
+  "fuente": "SFMTA — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder y OpenStreetMap (Overpass, nodo compartido) 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "sf-12",
+  "nombre": "Mission St (8th St - 9th St)",
+  "lat": 37.77684,
+  "lon": -122.41393,
+  "estado": "multas",
+  "limite_mph": 20,
+  "precision": "tramo",
+  "fuente": "SFMTA — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "sf-13",
+  "nombre": "10th St (Harrison St - Folsom St)",
+  "lat": 37.7722,
+  "lon": -122.41205,
+  "estado": "multas",
+  "limite_mph": 25,
+  "precision": "tramo",
+  "fuente": "SFMTA — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "sf-14",
+  "nombre": "9th St (Bryant St - Harrison St)",
+  "lat": 37.77191,
+  "lon": -122.4093,
+  "estado": "multas",
+  "limite_mph": 25,
+  "precision": "tramo",
+  "fuente": "SFMTA — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "sf-15",
+  "nombre": "7th St (Harrison St - Folsom St)",
+  "lat": 37.77613,
+  "lon": -122.40707,
+  "estado": "multas",
+  "limite_mph": 25,
+  "precision": "tramo",
+  "fuente": "SFMTA — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "sf-16",
+  "nombre": "Harrison St (4th St - 5th St)",
+  "lat": 37.77991,
+  "lon": -122.40073,
+  "estado": "multas",
+  "limite_mph": 25,
+  "precision": "tramo",
+  "fuente": "SFMTA — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "sf-17",
+  "nombre": "Bryant St (2nd St - 3rd St)",
+  "lat": 37.7822,
+  "lon": -122.39473,
+  "estado": "multas",
+  "limite_mph": 25,
+  "precision": "tramo",
+  "fuente": "SFMTA — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "sf-18",
+  "nombre": "King St (4th St - 5th St)",
+  "lat": 37.77547,
+  "lon": -122.39517,
+  "estado": "multas",
+  "limite_mph": 30,
+  "precision": "tramo",
+  "fuente": "SFMTA — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "sf-19",
+  "nombre": "Market St (Danvers St - Douglass St)",
+  "lat": 37.76102,
+  "lon": -122.44148,
+  "estado": "multas",
+  "limite_mph": 30,
+  "precision": "tramo",
+  "fuente": "SFMTA — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "sf-20",
+  "nombre": "Guerrero St (19th St - 20th St)",
+  "lat": 37.75916,
+  "lon": -122.42362,
+  "estado": "multas",
+  "limite_mph": 25,
+  "precision": "tramo",
+  "fuente": "SFMTA — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "sf-21",
+  "nombre": "16th St (Bryant St - Potrero Ave)",
+  "lat": 37.76569,
+  "lon": -122.40901,
+  "estado": "multas",
+  "limite_mph": 25,
+  "precision": "tramo",
+  "fuente": "SFMTA — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "sf-22",
+  "nombre": "San Jose Ave (29th St - 30th St)",
+  "lat": 37.74312,
+  "lon": -122.42303,
+  "estado": "multas",
+  "limite_mph": 25,
+  "precision": "tramo",
+  "fuente": "SFMTA — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "sf-23",
+  "nombre": "Cesar Chavez St (Folsom St - Harrison St)",
+  "lat": 37.74832,
+  "lon": -122.41258,
+  "estado": "multas",
+  "limite_mph": 25,
+  "precision": "tramo",
+  "fuente": "SFMTA — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "sf-24",
+  "nombre": "Cesar Chavez St (Indiana St - Tennessee St)",
+  "lat": 37.75016,
+  "lon": -122.38947,
+  "estado": "multas",
+  "limite_mph": 30,
+  "precision": "tramo",
+  "fuente": "SFMTA — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "sf-25",
+  "nombre": "3rd St (Key Ave - Jamestown Ave)",
+  "lat": 37.71985,
+  "lon": -122.39678,
+  "estado": "multas",
+  "limite_mph": 25,
+  "precision": "tramo",
+  "fuente": "SFMTA — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "sf-26",
+  "nombre": "Bayshore Blvd SB (101 off-ramp - Tunnel Ave)",
+  "lat": 37.71833,
+  "lon": -122.40085,
+  "estado": "multas",
+  "limite_mph": 30,
+  "precision": "tramo",
+  "fuente": "SFMTA — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder 2026-12-08 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "sf-27",
+  "nombre": "Geneva Ave (Prague St - Brookdale Ave)",
+  "lat": 37.71142,
+  "lon": -122.42822,
+  "estado": "multas",
+  "limite_mph": 30,
+  "precision": "tramo",
+  "fuente": "SFMTA — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "sf-28",
+  "nombre": "Mission St (Ottawa Ave - Allison St)",
+  "lat": 37.71413,
+  "lon": -122.44314,
+  "estado": "multas",
+  "limite_mph": 20,
+  "precision": "tramo",
+  "fuente": "SFMTA — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "sf-29",
+  "nombre": "Alemany Blvd (Farragut Ave - Naglee Ave)",
+  "lat": 37.71296,
+  "lon": -122.45044,
+  "estado": "multas",
+  "limite_mph": 30,
+  "precision": "tramo",
+  "fuente": "SFMTA — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "sf-30",
+  "nombre": "Ocean Ave (Frida Kahlo Way - Howth St)",
+  "lat": 37.72436,
+  "lon": -122.44999,
+  "estado": "multas",
+  "limite_mph": 25,
+  "precision": "tramo",
+  "fuente": "SFMTA — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder y Photon/OpenStreetMap 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "sf-31",
+  "nombre": "San Jose Ave (Santa Ynez Ave - Ocean Ave)",
+  "lat": 37.72439,
+  "lon": -122.44356,
+  "estado": "multas",
+  "limite_mph": 25,
+  "precision": "tramo",
+  "fuente": "SFMTA — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "sf-32",
+  "nombre": "Monterey Blvd (Edna St - Congo St)",
+  "lat": 37.73156,
+  "lon": -122.4443,
+  "estado": "multas",
+  "limite_mph": 25,
+  "precision": "tramo",
+  "fuente": "SFMTA — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ },
+ {
+  "id": "sf-33",
+  "nombre": "Sloat Blvd (41st Ave - Skyline Blvd)",
+  "lat": 37.73413,
+  "lon": -122.49789,
+  "estado": "multas",
+  "limite_mph": 30,
+  "precision": "tramo",
+  "fuente": "SFMTA — Speed Safety Cameras - lista oficial; geocodificado con US Census Geocoder 2026-11-04 (punto medio del tramo, desde las dos intersecciones que lo delimitan)"
+ }
+]

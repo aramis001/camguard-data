@@ -1,0 +1,64 @@
+{
+ "files": {
+  "camaras_arlington.json": {
+   "version": 1,
+   "count": 54
+  },
+  "camaras_chicago.json": {
+   "version": 1,
+   "count": 509
+  },
+  "camaras_dc.json": {
+   "version": 2,
+   "count": 282
+  },
+  "camaras_glendale.json": {
+   "version": 2,
+   "count": 9
+  },
+  "camaras_la.json": {
+   "version": 2,
+   "count": 124
+  },
+  "camaras_longbeach.json": {
+   "version": 2,
+   "count": 18
+  },
+  "camaras_malibu.json": {
+   "version": 1,
+   "count": 5
+  },
+  "camaras_oakland.json": {
+   "version": 2,
+   "count": 18
+  },
+  "camaras_sanfrancisco.json": {
+   "version": 2,
+   "count": 33
+  },
+  "camaras_sanjose.json": {
+   "version": 2,
+   "count": 33
+  },
+  "camaras_seattle.json": {
+   "version": 2,
+   "count": 107
+  },
+  "camaras_semaforo_covina.json": {
+   "version": 1,
+   "count": 3
+  },
+  "camaras_semaforo_culvercity.json": {
+   "version": 1,
+   "count": 12
+  },
+  "camaras_semaforo_sanfrancisco.json": {
+   "version": 2,
+   "count": 18
+  },
+  "camaras_semaforo_sanjose.json": {
+   "version": 1,
+   "count": 4
+  }
+ }
+}

@@ -1,0 +1,35 @@
+[
+ {
+  "id": "sem-cov-01",
+  "nombre": "Azusa Ave & Cypress St",
+  "lat": 34.09573,
+  "lon": -117.90782,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": null,
+  "fuente": "Covina Police Department (covinapd.org) — programa descrito en su pagina oficial; lista de intersecciones del FAQ del portal oficial del programa (ViolationInfo), consultada 2026-11-04"
+ },
+ {
+  "id": "sem-cov-02",
+  "nombre": "Grand Ave & Badillo St",
+  "lat": 34.0861,
+  "lon": -117.87244,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": null,
+  "fuente": "Covina Police Department (covinapd.org) — programa descrito en su pagina oficial; lista de intersecciones del FAQ del portal oficial del programa (ViolationInfo), consultada 2026-11-04"
+ },
+ {
+  "id": "sem-cov-03",
+  "nombre": "Barranca Ave & Rowland St",
+  "lat": 34.07892,
+  "lon": -117.8813,
+  "estado": "activa",
+  "limite_mph": null,
+  "tipo": "semaforo",
+  "multa_usd": null,
+  "fuente": "Covina Police Department (covinapd.org) — programa descrito en su pagina oficial; lista de intersecciones del FAQ del portal oficial del programa (ViolationInfo), consultada 2026-11-04"
+ }
+]
